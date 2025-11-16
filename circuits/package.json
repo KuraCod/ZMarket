@@ -1,0 +1,19 @@
+{
+  "name": "zk-listing-circuits",
+  "version": "0.1.0",
+  "description": "ZK circuits for anonymous listings",
+  "scripts": {
+    "compile": "circom listing_eligibility.circom --r1cs --wasm --sym",
+    "setup": "snarkjs groth16 setup listing_eligibility.r1cs pot12_final.ptau listing_eligibility_0000.zkey",
+    "verify-key": "snarkjs zkey export verificationkey listing_eligibility_0000.zkey verification_key.json",
+    "build": "npm run compile && npm run setup && npm run verify-key",
+    "test": "node test_circuit.js"
+  },
+  "dependencies": {
+    "circomlib": "^2.0.5"
+  },
+  "devDependencies": {
+    "snarkjs": "^0.7.0"
+  }
+}
+

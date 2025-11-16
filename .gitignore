@@ -1,0 +1,53 @@
+target/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+pnpm*
+Cargo.lock
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Keys and secrets
+*.key
+*.keypair
+*keypair.json
+*deployer.json
+*_KEY
+*_SECRET
+*_PRIVATE_KEY
+
+# Production keys
+ZK_VERIFIER_KEY
+deployment-keys/
+secrets/
+
+# Circuit artifacts (keep structure, but large files can be regenerated)
+circuits/artifacts/*.ptau
+circuits/artifacts/*.zkey
+# Keep verification key JSON (needed for conversion)
+!circuits/artifacts/verification_key.json
+!circuits/artifacts/verifying_key.rs
+
